@@ -305,18 +305,6 @@ Our vision is to create a connected, intelligent, and accessible agricultural ec
 
 ---
 
-## 👥 Contributors
-
-Developed as an AI-powered smart agriculture research and development project.
-
----
-
-## 📄 License
-
-License information will be added.
-
----
-
 <div align="center">
 
 ### 🌱 AgroPlay – Bringing Intelligence, Learning & Innovation to Agriculture
