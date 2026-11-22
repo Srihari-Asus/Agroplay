@@ -295,13 +295,7 @@ npm run dev
 
 <!-- Add screenshots of AgroPlay here -->
 
-| Dashboard | AI Diagnosis |
-|---|---|
-| Add Dashboard Screenshot | Add Diagnosis Screenshot |
-
-| Crop Planning | Market Insights |
-|---|---|
-| Add Crop Planning Screenshot | Add Market Screenshot |
+<img width="1917" height="967" alt="image" src="https://github.com/user-attachments/assets/5338c8c4-1032-41b0-bef2-ec4162f61278" />
 
 ---
 
